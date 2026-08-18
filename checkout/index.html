@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout — My Store</title>
+  </head>
+  <body>
+    <div id="nav-container"></div>
+
+    <section class="checkout">
+      <div class="checkout__inner">
+        <h1 class="checkout__title">Checkout</h1>
+
+        <div class="checkout__steps">
+          <span class="checkout__step is-active" data-step="1">Shipping</span>
+          <span class="checkout__step-sep">&rarr;</span>
+          <span class="checkout__step" data-step="2">Delivery</span>
+          <span class="checkout__step-sep">&rarr;</span>
+          <span class="checkout__step" data-step="3">Review & Pay</span>
+        </div>
+
+        <div class="checkout__layout">
+          <div class="checkout__main">
+            <div id="step-1" class="checkout__panel">
+              <h2 class="checkout__panel-title">Shipping Address</h2>
+              <div id="address-list" class="checkout__address-list"></div>
+              <button id="new-address-btn" class="btn btn--outline checkout__new-addr-btn" type="button">
+                + New Address
+              </button>
+              <div id="address-form-container" hidden></div>
+              <button id="step-1-next" class="btn btn--primary checkout__next-btn" disabled>
+                Continue to Delivery
+              </button>
+            </div>
+
+            <div id="step-2" class="checkout__panel" hidden>
+              <h2 class="checkout__panel-title">Shipping Method</h2>
+              <div id="shipping-options" class="checkout__shipping-options">
+                <p class="checkout__loading">Loading shipping rates...</p>
+              </div>
+              <div class="checkout__step-nav">
+                <button id="step-2-back" class="btn btn--outline" type="button">Back</button>
+                <button id="step-2-next" class="btn btn--primary" disabled>Continue to Review</button>
+              </div>
+            </div>
+
+            <div id="step-3" class="checkout__panel" hidden>
+              <h2 class="checkout__panel-title">Review & Pay</h2>
+              <div id="order-items" class="checkout__order-items"></div>
+              <div class="checkout__coupon">
+                <input id="coupon-input" type="text" class="auth-form__input" placeholder="Coupon code" />
+                <button id="apply-coupon" class="btn btn--outline" type="button">Apply</button>
+              </div>
+              <div id="coupon-message" class="checkout__coupon-msg" hidden></div>
+              <div class="checkout__step-nav">
+                <button id="step-3-back" class="btn btn--outline" type="button">Back</button>
+                <button id="pay-btn" class="btn btn--primary">Pay with Stripe</button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="checkout__sidebar">
+            <h2 class="checkout__sidebar-title">Order Summary</h2>
+            <div class="checkout__summary-row">
+              <span>Subtotal</span>
+              <span id="summary-subtotal">$0.00</span>
+            </div>
+            <div class="checkout__summary-row" id="shipping-row">
+              <span>Shipping</span>
+              <span id="summary-shipping">&mdash;</span>
+            </div>
+            <div class="checkout__summary-row" id="discount-row" hidden>
+              <span>Discount</span>
+              <span id="summary-discount">-$0.00</span>
+            </div>
+            <hr />
+            <div class="checkout__summary-row checkout__summary-row--total">
+              <span>Total</span>
+              <span id="summary-total">$0.00</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div id="footer-container"></div>
+    <script type="module" src="/src/js/checkout.js"></script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart — Christin Ink Ideas</title>
+  </head>
+  <body>
+    <div id="nav-container"></div>
+
+    <section class="cart-page">
+      <div class="cart-page__inner">
+        <div id="breadcrumb-container" class="cart-page__breadcrumb"></div>
+        <h1 class="cart-page__title">Your Cart</h1>
+
+        <div id="cart-loading" class="cart-page__loading">Loading cart...</div>
+
+        <div id="cart-content" class="cart-page__layout" hidden>
+          <div id="cart-items" class="cart-page__items"></div>
+          <aside id="cart-summary" class="cart-page__summary">
+            <h2 class="cart-page__summary-title">Order Summary</h2>
+            <div class="cart-page__summary-row">
+              <span>Subtotal</span>
+              <span id="cart-subtotal">$0.00</span>
+            </div>
+            <a href="/checkout/" id="checkout-btn" class="btn btn--primary cart-page__checkout-btn">
+              Proceed to Checkout
+            </a>
+            <a href="/customize/" class="cart-page__continue">Create Another Design</a>
+          </aside>
+        </div>
+
+        <div id="cart-empty" class="cart-page__empty" hidden>
+          <h2>Your cart is empty</h2>
+          <p>Create a custom design and we'll print it just for you.</p>
+          <a href="/customize/" class="btn btn--primary">Create Your Design</a>
+        </div>
+      </div>
+    </section>
+
+    <div id="footer-container"></div>
+    <script type="module" src="/src/js/cart.js"></script>
+  </body>
+</html>

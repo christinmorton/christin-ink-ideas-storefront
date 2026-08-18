@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Your Design | Christin Ink Ideas</title>
+  <meta name="description" content="Upload your favorite photo and turn it into wearable art. Custom printed t-shirts, hoodies, and sweatshirts." />
+</head>
+<body>
+  <div id="nav-container"></div>
+
+  <main class="customize-page">
+    <div class="customize-page__inner">
+      <div class="customize-page__header">
+        <h1>Create Your Custom Design</h1>
+        <p>Upload your photo, choose a garment, and we'll print it for you.</p>
+      </div>
+
+      <div class="customize-page__layout">
+        <div class="customize-page__preview-col">
+          <div id="view-tabs-container"></div>
+          <div id="mockup-container"></div>
+          <div id="position-controls-container"></div>
+        </div>
+
+        <div class="customize-page__options-col">
+          <section class="customize-page__section">
+            <h2 class="customize-page__section-title">1. Upload Your Photo</h2>
+            <div id="upload-container"></div>
+            <div id="image-tools-container"></div>
+          </section>
+
+          <section class="customize-page__section">
+            <h2 class="customize-page__section-title">2. Placement</h2>
+            <div id="placement-container"></div>
+            <div id="back-upload-container" hidden></div>
+          </section>
+
+          <section class="customize-page__section">
+            <h2 class="customize-page__section-title">3. Choose Your Garment</h2>
+            <div id="garment-container"></div>
+          </section>
+
+          <section class="customize-page__section">
+            <h2 class="customize-page__section-title">4. Select Size & Color</h2>
+            <div id="size-color-container"></div>
+          </section>
+
+          <div class="customize-page__summary">
+            <div id="price-display" class="customize-page__price"></div>
+            <button id="add-to-cart-btn" class="btn btn--primary btn--lg" disabled>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="footer-container"></div>
+  <script type="module" src="/src/js/customize.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+Copyright (c) 2026 Christin Morton. All rights reserved.
+
+This source code is published for the purposes of review, evaluation, and
+demonstration of the author's work. It is source-available, not open source.
+
+
+PERMITTED
+
+You may:
+
+  - View, read, and study this source code.
+  - Clone the repository and run it locally for the purpose of evaluating it.
+  - Quote short excerpts with attribution, for example in a review, article,
+    or discussion of the author's work.
+
+
+NOT PERMITTED
+
+Without prior written permission from the copyright holder, you may not:
+
+  - Use this software, in whole or in part, in any production or commercial
+    setting, including operating a store, service, or product based on it.
+  - Redistribute, republish, sublicense, or sell this software or any
+    substantial portion of it.
+  - Create or distribute derivative works based on it.
+
+No trademark rights are granted. "Christin Ink Ideas" and associated branding
+are not covered by any permission above.
+
+
+NOT PRODUCTION SOFTWARE
+
+This is a personal project under active development. It has not undergone an
+independent security audit and is not hardened for production use. It contains
+payment processing, authentication, and personal-data handling that would
+require thorough independent review, testing, and hardening before any real
+deployment. It is published to demonstrate engineering work, not as software
+fit for operating a business.
+
+
+NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+For licensing enquiries, contact the copyright holder.

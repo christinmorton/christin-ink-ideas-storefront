@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Set New Password — My Store</title>
+  </head>
+  <body>
+    <div id="nav-container"></div>
+
+    <section class="auth-page">
+      <div class="auth-page__inner">
+        <div class="auth-page__card">
+          <h1 class="auth-page__title">New Password</h1>
+          <p class="auth-page__subtitle">Choose a new password for your account</p>
+
+          <form id="reset-form" class="auth-form" novalidate>
+            <div class="auth-form__field">
+              <label for="password" class="auth-form__label">New Password</label>
+              <input id="password" type="password" class="auth-form__input" required autocomplete="new-password" />
+            </div>
+            <div class="auth-form__field">
+              <label for="password_confirmation" class="auth-form__label">Confirm Password</label>
+              <input id="password_confirmation" type="password" class="auth-form__input" required autocomplete="new-password" />
+            </div>
+            <div id="form-error" class="auth-form__error" hidden></div>
+            <button type="submit" class="btn btn--primary auth-form__submit">Update Password</button>
+          </form>
+
+          <p class="auth-page__footer-text">
+            <a href="/login/">Back to sign in</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div id="footer-container"></div>
+    <script type="module" src="/src/js/reset-password.js"></script>
+  </body>
+</html>

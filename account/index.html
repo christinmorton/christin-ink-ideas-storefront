@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Account — My Store</title>
+  </head>
+  <body>
+    <div id="nav-container"></div>
+
+    <section class="account">
+      <div class="account__inner">
+        <h1 class="account__title">My Account</h1>
+
+        <div id="dashboard-cards" class="account__dashboard"></div>
+
+        <div class="account__tabs">
+          <button class="account__tab is-active" data-tab="profile">Profile</button>
+          <button class="account__tab" data-tab="addresses">Addresses</button>
+          <a href="/account/orders/" class="account__tab">Orders</a>
+          <a href="/account/downloads/" class="account__tab">Downloads</a>
+          <a href="/account/licenses/" class="account__tab">Licenses</a>
+          <a href="/wishlist/" class="account__tab">Wishlist</a>
+        </div>
+
+        <div class="account__content">
+          <div id="tab-profile" class="account__panel">
+            <div class="account__profile-card">
+              <h2 class="account__section-title">Profile Details</h2>
+              <form id="profile-form" class="auth-form" novalidate>
+                <div class="auth-form__row">
+                  <div class="auth-form__field">
+                    <label for="first-name" class="auth-form__label">First Name</label>
+                    <input id="first-name" type="text" class="auth-form__input" autocomplete="given-name" />
+                  </div>
+                  <div class="auth-form__field">
+                    <label for="last-name" class="auth-form__label">Last Name</label>
+                    <input id="last-name" type="text" class="auth-form__input" autocomplete="family-name" />
+                  </div>
+                </div>
+                <div class="auth-form__field">
+                  <label for="email" class="auth-form__label">Email</label>
+                  <input id="email" type="email" class="auth-form__input" autocomplete="email" />
+                </div>
+                <div class="auth-form__field">
+                  <label for="phone" class="auth-form__label">Phone</label>
+                  <input id="phone" type="tel" class="auth-form__input" autocomplete="tel" />
+                </div>
+                <div id="profile-error" class="auth-form__error" hidden></div>
+                <button type="submit" class="btn btn--primary account__save-btn">Save Changes</button>
+              </form>
+            </div>
+
+            <div class="account__signout-section">
+              <p class="account__signout-label">Done for now?</p>
+              <button id="logout-btn" class="btn btn--outline account__logout">Sign Out</button>
+            </div>
+          </div>
+
+          <div id="tab-addresses" class="account__panel" hidden>
+            <div id="addresses-list" class="account__addresses"></div>
+            <button id="add-address-btn" class="btn btn--outline" type="button">+ Add Address</button>
+            <div id="address-form-wrap" hidden></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="footer-container"></div>
+    <script type="module" src="/src/js/account.js"></script>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product — My Store</title>
+  </head>
+  <body>
+    <div id="nav-container"></div>
+
+    <section class="pdp">
+      <div class="pdp__inner">
+        <div id="breadcrumb-container" class="pdp__breadcrumb"></div>
+
+        <div class="pdp__layout">
+          <div id="gallery-container" class="pdp__gallery"></div>
+
+          <div class="pdp__info">
+            <div id="product-category" class="pdp__category"></div>
+            <h1 id="product-title" class="pdp__title"></h1>
+            <div id="product-rating" class="pdp__rating"></div>
+            <div id="product-price" class="pdp__price"></div>
+            <p id="product-short-desc" class="pdp__short-desc"></p>
+
+            <div id="variant-container" class="pdp__variants"></div>
+            <div id="license-tier-container" class="pdp__license-tiers" hidden></div>
+
+            <button id="add-to-cart-btn" class="btn btn--primary pdp__add-btn" disabled>
+              Add to Cart
+            </button>
+
+            <div id="product-description" class="pdp__description"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pdp-reviews">
+      <div class="pdp-reviews__inner">
+        <h2 class="pdp-reviews__title">Reviews</h2>
+        <div id="reviews-container"></div>
+      </div>
+    </section>
+
+    <div id="footer-container"></div>
+    <script type="module" src="/src/js/product.js"></script>
+  </body>
+</html>

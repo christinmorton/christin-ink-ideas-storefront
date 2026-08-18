@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orders — My Store</title>
+  </head>
+  <body>
+    <div id="nav-container"></div>
+
+    <section class="orders-page">
+      <div class="orders-page__inner">
+        <div id="breadcrumb-container" class="orders-page__breadcrumb"></div>
+        <h1 class="orders-page__title">Order History</h1>
+        <div id="orders-list" class="orders-page__list"></div>
+        <div id="orders-empty" class="orders-page__empty" hidden>
+          <p>No orders yet.</p>
+          <a href="/catalog/" class="btn btn--primary">Start Shopping</a>
+        </div>
+        <div id="orders-pagination" class="pagination" hidden></div>
+      </div>
+    </section>
+
+    <div id="footer-container"></div>
+    <script type="module" src="/src/js/orders.js"></script>
+  </body>
+</html>

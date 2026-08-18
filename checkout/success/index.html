@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Confirmed — My Store</title>
+  </head>
+  <body>
+    <div id="nav-container"></div>
+
+    <section class="order-success">
+      <div class="order-success__inner">
+        <div class="order-success__card">
+          <h1 class="order-success__title">Order Confirmed!</h1>
+          <p class="order-success__subtitle">Thank you for your purchase.</p>
+          <div id="order-details" class="order-success__details"></div>
+          <div id="download-links" class="order-success__downloads" hidden></div>
+          <div class="order-success__actions">
+            <a href="/account/orders/" class="btn btn--primary">View Orders</a>
+            <a href="/catalog/" class="btn btn--outline">Continue Shopping</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="footer-container"></div>
+    <script type="module" src="/src/js/checkout-success.js"></script>
+  </body>
+</html>
